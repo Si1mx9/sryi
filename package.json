@@ -18,7 +18,6 @@
     "vite": "^5.2.9"
   },
   "dependencies": {
-    "gsap": "^3.7.0",
-    "loconative-scroll": "https://github.com/quentinhocde/loconative-scroll"
+    "gsap": "^3.7.0"
   }
 }
